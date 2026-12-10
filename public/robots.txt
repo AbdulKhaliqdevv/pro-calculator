@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pro-calculator-ak.vercel.app/sitemap.xml

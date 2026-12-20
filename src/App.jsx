@@ -88,7 +88,7 @@ export default function App() {
 
       <footer className="footer">
         &copy; {new Date().getFullYear()} Pro Calculator &bull; A project by{" "}
-        <a href="https://github.com/AbdulKhaliqdevv" target="_blank" rel="noopener noreferrer">Abdulkhaliq.dev</a>
+        <a href="https://abdulkhaliq-dev.vercel.app/" target="_blank" rel="noopener noreferrer">Abdulkhaliq.dev</a>
       </footer>
     </>
   );
